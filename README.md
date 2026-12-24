@@ -22,30 +22,61 @@ Você abre, clica e escreve. Sem modos nem comandos para decorar.
 - Atalhos que você já conhece, como `Ctrl+C`, `Ctrl+V` e `Ctrl+S`
 - Em português, espanhol e inglês
 
-**Instalar no Linux:** cole no terminal. Não pede senha.
+### 🐧 Linux
+
+Cole no terminal. Não pede senha.
 
 ```bash
 curl -fsSL https://github.com/DantasBackendDev/editor-dantas-app/releases/latest/download/instalar.sh | sh
 ```
 
-Depois, abra pelo ícone **Editor Dantas** ou digite `dantas`. Para atualizar, rode o mesmo comando.
+Funciona em Linux de 64 bits (x86_64), a partir do Debian 12 e do Ubuntu 22.04. No Wayland, instale também o `wl-clipboard`, para copiar e colar.
 
-**Remover:**
+### 🪟 Windows (Beta)
+
+**Versão de teste.** Experimente e [me conte o que achou](https://github.com/DantasBackendDev/editor-dantas-app/issues)! Cole no PowerShell. Não pede senha.
+
+```powershell
+irm https://github.com/DantasBackendDev/editor-dantas-app/releases/latest/download/instalar.ps1 | iex
+```
+
+### Depois de instalar
+
+Abra pelo ícone **Editor Dantas** ou digite `dantas`. Para atualizar, rode o mesmo comando de instalar.
+
+Apareceram quadradinhos no lugar dos ícones? Use uma [Nerd Font](https://www.nerdfonts.com) no seu terminal.
+
+<details>
+<summary>Como remover</summary>
+
+No Linux:
 
 ```bash
 curl -fsSL https://github.com/DantasBackendDev/editor-dantas-app/releases/latest/download/instalar.sh | sh -s remover
 ```
 
-Funciona em Linux de 64 bits (x86_64), a partir do Debian 12 e do Ubuntu 22.04. No Wayland, instale também o `wl-clipboard`, para copiar e colar.
+No Windows:
+
+```powershell
+$env:EDITOR_DANTAS='remover'; irm https://github.com/DantasBackendDev/editor-dantas-app/releases/latest/download/instalar.ps1 | iex
+```
+
+</details>
 
 ## Español
 
 Un editor de código para la terminal, liviano y fácil de usar. Abre, haz clic y escribe: sin modos ni comandos que memorizar. Tiene pestañas, menú del botón derecho, sugerencias y errores en rojo para Python.
 
-**Instalar en Linux:** pega esto en la terminal. No pide contraseña.
+**🐧 Linux:** pega esto en la terminal. No pide contraseña.
 
 ```bash
 curl -fsSL https://github.com/DantasBackendDev/editor-dantas-app/releases/latest/download/instalar.sh | sh
+```
+
+**🪟 Windows (Beta), versión de prueba:** pega esto en PowerShell y [cuéntame qué te pareció](https://github.com/DantasBackendDev/editor-dantas-app/issues).
+
+```powershell
+irm https://github.com/DantasBackendDev/editor-dantas-app/releases/latest/download/instalar.ps1 | iex
 ```
 
 Después, ábrelo desde el ícono **Editor Dantas** o escribe `dantas`. La primera vez, el editor te pregunta el idioma.
@@ -54,10 +85,16 @@ Después, ábrelo desde el ícono **Editor Dantas** o escribe `dantas`. La prime
 
 A light, easy-to-use code editor for the terminal. Open it, click and type: no modes or commands to memorize. It has tabs, a right-click menu, and suggestions and error highlighting for Python.
 
-**Install on Linux:** paste this into your terminal. No password needed.
+**🐧 Linux:** paste this into your terminal. No password needed.
 
 ```bash
 curl -fsSL https://github.com/DantasBackendDev/editor-dantas-app/releases/latest/download/instalar.sh | sh
+```
+
+**🪟 Windows (Beta), test version:** paste this into PowerShell and [tell me what you think](https://github.com/DantasBackendDev/editor-dantas-app/issues).
+
+```powershell
+irm https://github.com/DantasBackendDev/editor-dantas-app/releases/latest/download/instalar.ps1 | iex
 ```
 
 Then open it from the **Editor Dantas** icon or type `dantas`. The first time, the editor asks for your language.
