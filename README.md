@@ -9,6 +9,10 @@
   <a href="#português">Português</a> · <a href="#español">Español</a> · <a href="#english">English</a>
 </p>
 
+<p align="center">
+  <img src="tela.png" alt="O Editor Dantas aberto com um arquivo Python" width="850">
+</p>
+
 ## Português
 
 Você abre, clica e escreve. Sem modos nem comandos para decorar.
